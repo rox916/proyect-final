@@ -14,6 +14,8 @@ from routes.abecedario.routes_abecedario import router as abecedario_router
 from routes.numeros.routes_numeros import router as numeros_router
 from routes.operaciones.routes_operaciones import router as operaciones_router
 
+import utils.transport
+import utils.session
 # Crear aplicación FastAPI
 app = FastAPI(
     title=settings.APP_NAME,
